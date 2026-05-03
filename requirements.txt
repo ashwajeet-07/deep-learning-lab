@@ -1,0 +1,9 @@
+transformers
+torch
+streamlit
+datasets
+rouge-score
+pandas
+sentencepiece
+accelerate
+evaluate
